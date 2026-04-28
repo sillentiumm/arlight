@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <header>
+    <div class="wrapper">
+      <div class="header">
+        <h3 class="header-logo">
+          Arlight
+        </h3>
+        <div>
+          <p id="tab-count">Открытых вкладок: 1</p>
+        </div>
+      </div>
+    </div>
+  </header>
+  <section>
+    <div class="wrapper">
+      <div class="cards">
+        <div class="card">
+          <h4>Карточка 1</h4>
+          <div class="card_description">
+            <p>Описание</p>
+            <p>Описание</p>
+            <p>Описание</p>
+          </div>
+          <button class="button button-mini">+</button>
+        </div>
+        <div class="card">
+          <h4>Карточка 1</h4>
+          <div class="card_description">
+            <p>Более длинное описание на несколько строк</p>
+            <p>Описание</p>
+            <p>Более длинное описание на несколько строк</p>
+          </div>
+          <button class="button button-mini">+</button>
+        </div>
+        <div class="card">
+          <h4>Карточка 3</h4>
+          <div class="card_description">
+            <p>Описание</p>
+            <p>Описание</p>
+            <p>Описание</p>
+          </div>
+          <button class="button button-mini">+</button>
+        </div>
+        <div class="card">
+          <h4>Карточка 4</h4>
+          <div class="card_description">
+            <p>Описание</p>
+            <p>Описание</p>
+            <p>Описание</p>
+          </div>
+          <button class="button button-mini">+</button>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section>
+    <div class="wrapper">
+      <div class="subscription">
+        <form id="subscription-form" action="">
+          <input id="subscription-input" placeholder="Email" type="text">
+          <button form="subscription-form" class="button">Подписаться</button>
+        </form>
+        <span id="subscription-error" class="error subscription-error">
+          Ошибка
+        </span>
+        <h4>Подписанные email'ы</h4>
+        <ul id="subscription-list">
+          <li>email1@mail.ru</li>
+          <li>testemail@gmail.ru</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+  <footer>
+    <div class="wrapper">
+      <button id="theme-button" class="button">Темная тема</button>
+    </div>
+  </footer>
+
+  <script src="subsription.js"></script>
+  <script src="script-worker.js"></script>
+</body>
+
+</html>
